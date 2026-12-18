@@ -28,3 +28,4 @@ if __name__ == "__main__":
     if conexion:
         conexion.close()
         print("Conexión cerrada correctamente.")
+
